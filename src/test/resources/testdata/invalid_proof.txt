@@ -1,0 +1,1 @@
+[QA TEST] This plain text file is used to verify SafeSignal server-side proof file type validation.

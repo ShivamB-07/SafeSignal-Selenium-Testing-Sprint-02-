@@ -1,0 +1,17 @@
+com\safesignal\tests\QuerySubmissionTest.class
+com\safesignal\tests\HomePageTest.class
+com\safesignal\tests\QuizTest.class
+com\safesignal\tests\SecurityTest.class
+com\safesignal\tests\TestMeta.class
+com\safesignal\tests\QuickCheckTest.class
+com\safesignal\tests\TestExecutionListener$TestRecord.class
+com\safesignal\tests\TestConfig.class
+com\safesignal\tests\TestExecutionListener.class
+com\safesignal\tests\HumanSupportTest.class
+com\safesignal\tests\TestExecutionListener$ResolvedMeta.class
+com\safesignal\tests\EndToEndTest.class
+com\safesignal\tests\AuthenticationTest.class
+com\safesignal\tests\BaseTest.class
+com\safesignal\tests\PublicReportsTest.class
+com\safesignal\tests\QueryTrackingTest.class
+com\safesignal\tests\AssistantTest.class

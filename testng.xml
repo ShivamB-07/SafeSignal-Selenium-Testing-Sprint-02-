@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SafeSignal Automation Suite" verbose="1">
+    <test name="SafeSignal Functional and E2E Regression Suite">
+        <classes>
+            <class name="com.safesignal.tests.HomePageTest"/>
+            <class name="com.safesignal.tests.QuickCheckTest"/>
+            <class name="com.safesignal.tests.AssistantTest"/>
+            <class name="com.safesignal.tests.QuerySubmissionTest"/>
+            <class name="com.safesignal.tests.QueryTrackingTest"/>
+            <class name="com.safesignal.tests.HumanSupportTest"/>
+            <class name="com.safesignal.tests.PublicReportsTest"/>
+            <class name="com.safesignal.tests.QuizTest"/>
+            <class name="com.safesignal.tests.AuthenticationTest"/>
+            <class name="com.safesignal.tests.SecurityTest"/>
+            <class name="com.safesignal.tests.EndToEndTest"/>
+        </classes>
+    </test>
+</suite>
